@@ -1,0 +1,11 @@
+Time resolution is 1 ps
+[PASS] T1: Basic 101 detected
+[PASS] T2: 100 correctly gives no match
+[PASS] T3a: First match in 10101 detected
+[PASS] T3b: Overlapping second match detected
+[PASS] T4: 1101 correctly detects match on last 101
+[PASS] T5: Async reset clears match
+[PASS] T6: All zeros gives no match
+
+7/7 tests passed.
+$finish called at time : 466 ns : File "D:/SV codes/project_5/project_5.srcs/sources_1/imports/Sequence_Detector/tb_seq_det_101.sv" Line 161
